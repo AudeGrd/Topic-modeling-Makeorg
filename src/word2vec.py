@@ -8,7 +8,8 @@ per proposal (df["lemmas"].tolist()).
 
 Reproducibility: models are trained with a fixed seed and a single worker thread.
 For a fully deterministic run, gensim also requires the PYTHONHASHSEED environment
-variable to be set before Python starts (e.g. PYTHONHASHSEED=0).
+variable to be set before Python starts (e.g. PYTHONHASHSEED=0); the run scripts in
+scripts/ set it automatically.
 
 This module contains code only: no data and no results.
 """
