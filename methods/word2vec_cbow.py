@@ -23,11 +23,12 @@ GRID = {
 
 # Words whose neighbours we inspect to judge each model, by theme
 TEST_WORDS = [
-    "enfant", "école", "éducation", "formation",
-    "emploi", "travail", "entreprise",
-    "santé",
-    "environnement",
-    "donnée",
+    "école", "former", "apprendre",        # education
+    "travail", "emploi", "entreprise",     # work
+    "santé", "soin",                       # health
+    "limiter", "interdire", "encadrer",    # regulation
+    "donnée", "protéger",                  # data protection
+    "risque", "éthique",                   # limits of AI
 ]
 
 
